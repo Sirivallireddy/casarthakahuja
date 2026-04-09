@@ -1,0 +1,5 @@
+playwright
+yt-dlp
+openai-whisper
+torch
+
